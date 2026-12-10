@@ -1,6 +1,8 @@
 package com.example.myrooms;
 
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -20,5 +22,10 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        Button btnAddRoom = findViewById(R.id.btnAddRoom);
+        btnAddRoom.setOnClickListener(view -> {
+            Toast.makeText(this,getString(R.string.button_pressed),Toast.LENGTH_SHORT).show();
+        });
+
     }
 }

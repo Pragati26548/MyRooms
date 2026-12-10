@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">My Rooms</string>
+    <string name="app_title">My Rooms</string>
+    <string name="add_room">Add room</string>
+
+    <string name="button_pressed">Button pressed</string>
 </resources>
