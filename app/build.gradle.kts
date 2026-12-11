@@ -7,6 +7,10 @@ android {
     compileSdk {
         version = release(37)
     }
+    buildFeatures {
+        viewBinding = true
+    }
+
 
     defaultConfig {
         applicationId = "com.example.myrooms"
