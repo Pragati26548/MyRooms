@@ -2,6 +2,9 @@
     <string name="app_name">My Rooms</string>
     <string name="app_title">My Rooms</string>
     <string name="add_room">Add room</string>
-
+    <string name="room_id">Room ID: %1$d</string>
+    <string name="room_name">Room Name: %1$s</string>
+    <string name="room_rent">Room Rent: ₹%1$d</string>
+    <string name="invalid_room">Invalid Room</string>
     <string name="button_pressed">Button pressed</string>
 </resources>

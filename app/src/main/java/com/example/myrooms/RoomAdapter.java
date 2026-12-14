@@ -1,5 +1,6 @@
 package com.example.myrooms;
 
+import android.content.Intent;
 import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
@@ -30,7 +31,13 @@ public class RoomAdapter extends RecyclerView.Adapter<RoomAdapter.RoomViewHolder
         RoomItem room = roomList.get(position);
         holder.binding.textRoomName.setText(room.getRoomName());
         holder.binding.textRent.setText("₹" + room.getRent());
-
+        holder.binding.getRoot().setOnClickListener(v ->{
+            Intent intent = new Intent(v.getContext(),RoomDetailActivity.class);
+            intent.putExtra(RoomDetailActivity.EXTRA_ROOM_ID, room.getRoomId());
+            intent.putExtra(RoomDetailActivity.EXTRA_ROOM_NAME, room.getRoomName());
+            intent.putExtra(RoomDetailActivity.EXTRA_ROOM_RENT, room.getRent());
+            v.getContext().startActivity(intent);
+        });
     }
     // This method returns the total number of rooms.
     @Override

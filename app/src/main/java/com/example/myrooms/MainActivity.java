@@ -23,7 +23,7 @@ public class MainActivity extends AppCompatActivity {
         setContentView(binding.getRoot());
         List<RoomItem> roomList = new ArrayList<>();
         for (int i = 1; i <= 20; i++) {
-            roomList.add(new RoomItem("Room " + i, 5000 + (i * 100)));
+            roomList.add(new RoomItem(i,"Room " + i, 5000 + (i * 100)));
         }
         binding.recyclerRooms.setLayoutManager(new LinearLayoutManager(this));
         binding.recyclerRooms.setAdapter(new RoomAdapter(roomList));
