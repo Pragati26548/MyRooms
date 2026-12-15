@@ -2,6 +2,7 @@ package com.example.myrooms;
 
 import android.os.Bundle;
 import android.widget.Toast;
+import android.util.Log;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -19,7 +20,7 @@ public class RoomDetailActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
+        Log.w("LIFE","Detail onCreate");
         ActivityRoomDetailBinding binding =
                 ActivityRoomDetailBinding.inflate(getLayoutInflater());
 
@@ -52,5 +53,35 @@ public class RoomDetailActivity extends AppCompatActivity {
         binding.textRoomId.setText(getString(R.string.room_id, roomId));
         binding.textRoomName.setText(getString(R.string.room_name, roomName));
         binding.textRoomRent.setText(getString(R.string.room_rent, rent));
+    }
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.w("LIFE", "Detail onStart");
+    }
+    @Override
+    protected void onResume() {
+         super.onResume();
+         Log.w("LIFE","Detail onResume");
+    }
+    @Override
+    protected void onPause() {
+        super.onPause();
+        Log.w("LIFE", "Detail onPause");
+    }
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Log.w("LIFE", "Detail onStop");
+    }
+    @Override
+    protected void onRestart() {
+        super.onRestart();
+        Log.w("LIFE", "Detail onRestart");
+    }
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.w("LIFE", "Detail onDestroy");
     }
 }

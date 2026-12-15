@@ -7,4 +7,5 @@
     <string name="room_rent">Room Rent: ₹%1$d</string>
     <string name="invalid_room">Invalid Room</string>
     <string name="button_pressed">Button pressed</string>
+    <string name="pressed_count">Pressed %1$d times</string>
 </resources>
